@@ -1,0 +1,29 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - uses: actions/checkout@v3
+    
+    - name: Create release package
+      run: |
+        mkdir -p cockpit-lxc-plugin
+        cp -r src lib manifest.json README.md LICENSE install.sh cockpit-lxc-plugin/
+        tar -czf cockpit-lxc-plugin.tar.gz cockpit-lxc-plugin/
+    
+    - name: Upload Release Asset
+      uses: actions/upload-release-asset@v1
+      env:
+        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      with:
+        upload_url: ${{ github.event.release.upload_url }}
+        asset_path: ./cockpit-lxc-plugin.tar.gz
+        asset_name: cockpit-lxc-plugin.tar.gz
+        asset_content_type: application/gzip

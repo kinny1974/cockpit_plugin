@@ -1,0 +1,17 @@
+{
+  "name": "cockpit-lxc-plugin",
+  "version": "1.0.0",
+  "description": "Cockpit plugin for managing LXC containers",
+  "main": "src/index.js",
+  "scripts": {
+    "build": "echo 'No build step required for cockpit plugin'",
+    "test": "echo 'No tests configured'"
+  },
+  "keywords": ["cockpit", "lxc", "containers", "linux"],
+  "author": "Cockpit LXC Plugin Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/cockpit-lxc-plugin.git"
+  }
+}

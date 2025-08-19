@@ -1,0 +1,19 @@
+{
+    "version": "1.0.0",
+    "requires": {
+        "cockpit": "201 >= 201"
+    },
+    "name": "lxc-manager",
+    "description": "Gestión de contenedores LXC desde Cockpit",
+    "description.es": "Administrador de contenedores LXC para Cockpit",
+    "author": "Cockpit LXC Plugin Team",
+    "license": "MIT",
+    "priority": 100,
+    "menu": {
+        "index": {
+            "label": "LXC Containers",
+            "label.es": "Contenedores LXC",
+            "order": 50
+        }
+    }
+}
